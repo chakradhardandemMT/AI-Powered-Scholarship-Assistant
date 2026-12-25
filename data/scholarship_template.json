@@ -1,0 +1,83 @@
+[
+  {
+    "scholarship_id": "REPLACE-WITH-UNIQUE-ID-001",
+    "name": "REPLACE WITH OFFICIAL SCHOLARSHIP NAME",
+    "provider_name": "REPLACE WITH OFFICIAL PROVIDER / MINISTRY / FOUNDATION NAME",
+    "provider_type": "CENTRAL_GOVERNMENT",
+    "description": "REPLACE WITH VERIFIED SUMMARY OF THE SCHOLARSHIP PURPOSE AND SCOPE.",
+    "education_levels": [
+      "Undergraduate"
+    ],
+    "eligible_states": [
+      "ALL"
+    ],
+    "courses_streams": [
+      "ALL"
+    ],
+    "target_categories": [
+      "ALL"
+    ],
+    "amount_benefits": null,
+    "start_date": null,
+    "closing_date": null,
+    "eligibility_summary": "REPLACE WITH VERIFIED PLAIN-LANGUAGE ELIGIBILITY SUMMARY FROM OFFICIAL SOURCE.",
+    "official_source_url": null,
+    "application_url": null,
+    "last_verified_date": null,
+    "is_active": true,
+    "is_synthetic": true,
+    "criteria": [
+      {
+        "field_name": "education_level",
+        "criterion_label": "Current Education Level",
+        "operator": "in",
+        "expected_value": [
+          "Undergraduate"
+        ],
+        "value_type": "list",
+        "unit": null,
+        "is_mandatory": true,
+        "explanation_template": "Replace with the exact verified education level rule.",
+        "display_order": 1
+      },
+      {
+        "field_name": "marks_percentage",
+        "criterion_label": "Minimum Marks Percentage",
+        "operator": "gte",
+        "expected_value": 60,
+        "value_type": "number",
+        "unit": "%",
+        "is_mandatory": true,
+        "explanation_template": "Replace with the exact verified marks threshold (or remove if not applicable).",
+        "display_order": 2
+      },
+      {
+        "field_name": "annual_family_income",
+        "criterion_label": "Maximum Annual Family Income",
+        "operator": "lte",
+        "expected_value": 250000,
+        "value_type": "number",
+        "unit": "INR",
+        "is_mandatory": true,
+        "explanation_template": "Replace with the exact verified income ceiling (or remove if not applicable).",
+        "display_order": 3
+      }
+    ],
+    "required_documents": [
+      {
+        "doc_type": "marksheet",
+        "doc_label": "Latest Academic Marksheet",
+        "description": "Replace with exact official issuing/format note.",
+        "is_mandatory": true,
+        "display_order": 1
+      },
+      {
+        "doc_type": "income_certificate",
+        "doc_label": "Annual Family Income Certificate",
+        "description": "Replace with exact official authority note.",
+        "is_mandatory": true,
+        "display_order": 2
+      }
+    ]
+  }
+]

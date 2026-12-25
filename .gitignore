@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment & Secrets
+.env
+frontend/.env
+frontend/node_modules/
+frontend/dist/
+
+# Runtime Database Artifacts
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# Temporary Uploads & Generated Reports
+tmp/
+uploads/
+*.pdf
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

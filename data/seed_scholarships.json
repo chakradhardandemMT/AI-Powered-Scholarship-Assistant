@@ -1,0 +1,1047 @@
+[
+  {
+    "scholarship_id": "SYN-CENT-001",
+    "name": "[SAMPLE] National Merit-cum-Means Undergraduate Scholarship",
+    "provider_name": "Synthetic Central Ministry Example",
+    "provider_type": "CENTRAL_GOVERNMENT",
+    "description": "SYNTHETIC SAMPLE RECORD FOR DEVELOPMENT AND TESTING ONLY. Illustrates a Central Government merit-cum-means scholarship for undergraduate students across India.",
+    "education_levels": [
+      "Undergraduate"
+    ],
+    "eligible_states": [
+      "ALL"
+    ],
+    "courses_streams": [
+      "Engineering",
+      "Science",
+      "Commerce",
+      "Arts"
+    ],
+    "target_categories": [
+      "ALL"
+    ],
+    "amount_benefits": "Rs. 20,000 per year tuition support (synthetic sample)",
+    "start_date": "2026-08-01",
+    "closing_date": "2026-10-31",
+    "eligibility_summary": "Undergraduate students across India with at least 60% marks, annual family income up to Rs. 2,50,000, and age between 17 and 25 years. Preference note for persons with disabilities (optional).",
+    "official_source_url": "https://example.org/synthetic/central-merit-ug",
+    "application_url": null,
+    "last_verified_date": null,
+    "is_active": true,
+    "is_synthetic": true,
+    "criteria": [
+      {
+        "field_name": "education_level",
+        "criterion_label": "Current Education Level",
+        "operator": "in",
+        "expected_value": [
+          "Undergraduate"
+        ],
+        "value_type": "list",
+        "is_mandatory": true,
+        "explanation_template": "Must be enrolled in an Undergraduate programme.",
+        "display_order": 1
+      },
+      {
+        "field_name": "marks_percentage",
+        "criterion_label": "Minimum Academic Percentage",
+        "operator": "gte",
+        "expected_value": 60,
+        "value_type": "number",
+        "unit": "%",
+        "is_mandatory": true,
+        "explanation_template": "Requires at least 60% marks in the latest academic assessment.",
+        "display_order": 2
+      },
+      {
+        "field_name": "annual_family_income",
+        "criterion_label": "Maximum Annual Family Income",
+        "operator": "lte",
+        "expected_value": 250000,
+        "value_type": "number",
+        "unit": "INR",
+        "is_mandatory": true,
+        "explanation_template": "Annual family income must not exceed Rs. 2,50,000.",
+        "display_order": 3
+      },
+      {
+        "field_name": "age",
+        "criterion_label": "Applicant Age Range",
+        "operator": "range",
+        "expected_value": {
+          "min": 17,
+          "max": 25
+        },
+        "value_type": "range",
+        "unit": "years",
+        "is_mandatory": true,
+        "explanation_template": "Applicant must be between 17 and 25 years of age (inclusive).",
+        "display_order": 4
+      },
+      {
+        "field_name": "disability_status",
+        "criterion_label": "Disability Preference (Optional)",
+        "operator": "bool",
+        "expected_value": true,
+        "value_type": "boolean",
+        "is_mandatory": false,
+        "explanation_template": "Optional preference note only; not required for eligibility.",
+        "display_order": 5
+      }
+    ],
+    "required_documents": [
+      {
+        "doc_type": "marksheet",
+        "doc_label": "Latest Academic Marksheet",
+        "description": "Selectable-text PDF showing marks or percentage.",
+        "is_mandatory": true,
+        "display_order": 1
+      },
+      {
+        "doc_type": "income_certificate",
+        "doc_label": "Annual Family Income Certificate",
+        "description": "Certificate issued by competent authority.",
+        "is_mandatory": true,
+        "display_order": 2
+      },
+      {
+        "doc_type": "bonafide_certificate",
+        "doc_label": "Bonafide Student Certificate",
+        "description": "Proof of current enrollment.",
+        "is_mandatory": true,
+        "display_order": 3
+      },
+      {
+        "doc_type": "disability_certificate",
+        "doc_label": "Disability Certificate (If Applicable)",
+        "description": "Optional unless claiming disability preference.",
+        "is_mandatory": false,
+        "display_order": 4
+      }
+    ]
+  },
+  {
+    "scholarship_id": "SYN-CENT-002",
+    "name": "[SAMPLE] Central Minority Inclusive Postgraduate Fellowship",
+    "provider_name": "Synthetic Central Welfare Board Example",
+    "provider_type": "CENTRAL_GOVERNMENT",
+    "description": "SYNTHETIC SAMPLE RECORD FOR DEVELOPMENT AND TESTING ONLY. Demonstrates minority-status and postgraduate income-based eligibility rules.",
+    "education_levels": [
+      "Postgraduate"
+    ],
+    "eligible_states": [
+      "ALL"
+    ],
+    "courses_streams": [
+      "ALL"
+    ],
+    "target_categories": [
+      "ALL"
+    ],
+    "amount_benefits": "Rs. 35,000 per year fellowship (synthetic sample)",
+    "start_date": "2026-09-01",
+    "closing_date": "2026-11-30",
+    "eligibility_summary": "Postgraduate students from notified minority communities with minimum 55% marks and annual family income up to Rs. 3,00,000.",
+    "official_source_url": "https://example.org/synthetic/central-minority-pg",
+    "application_url": null,
+    "last_verified_date": null,
+    "is_active": true,
+    "is_synthetic": true,
+    "criteria": [
+      {
+        "field_name": "education_level",
+        "criterion_label": "Current Education Level",
+        "operator": "eq",
+        "expected_value": "Postgraduate",
+        "value_type": "string",
+        "is_mandatory": true,
+        "explanation_template": "Open to Postgraduate students.",
+        "display_order": 1
+      },
+      {
+        "field_name": "minority_status",
+        "criterion_label": "Notified Minority Status",
+        "operator": "bool",
+        "expected_value": true,
+        "value_type": "boolean",
+        "is_mandatory": true,
+        "explanation_template": "Applicant must belong to a notified minority community.",
+        "display_order": 2
+      },
+      {
+        "field_name": "marks_percentage",
+        "criterion_label": "Minimum Marks Percentage",
+        "operator": "gte",
+        "expected_value": 55,
+        "value_type": "number",
+        "unit": "%",
+        "is_mandatory": true,
+        "explanation_template": "Requires at least 55% marks.",
+        "display_order": 3
+      },
+      {
+        "field_name": "annual_family_income",
+        "criterion_label": "Maximum Annual Family Income",
+        "operator": "lte",
+        "expected_value": 300000,
+        "value_type": "number",
+        "unit": "INR",
+        "is_mandatory": true,
+        "explanation_template": "Annual family income must not exceed Rs. 3,00,000.",
+        "display_order": 4
+      }
+    ],
+    "required_documents": [
+      {
+        "doc_type": "marksheet",
+        "doc_label": "Graduation Marksheet",
+        "description": "Previous qualifying exam marksheet.",
+        "is_mandatory": true,
+        "display_order": 1
+      },
+      {
+        "doc_type": "income_certificate",
+        "doc_label": "Annual Family Income Certificate",
+        "description": "Shows household annual income.",
+        "is_mandatory": true,
+        "display_order": 2
+      },
+      {
+        "doc_type": "admission_letter",
+        "doc_label": "Postgraduate Admission Letter",
+        "description": "Proof of admission to PG programme.",
+        "is_mandatory": true,
+        "display_order": 3
+      }
+    ]
+  },
+  {
+    "scholarship_id": "SYN-STAT-001",
+    "name": "[SAMPLE] Maharashtra Technical Education Assistance Grant",
+    "provider_name": "Synthetic State Directorate Example (Maharashtra)",
+    "provider_type": "STATE_GOVERNMENT",
+    "description": "SYNTHETIC SAMPLE RECORD FOR DEVELOPMENT AND TESTING ONLY. Illustrates state domicile and category-specific scholarship evaluation.",
+    "education_levels": [
+      "Diploma",
+      "Undergraduate"
+    ],
+    "eligible_states": [
+      "Maharashtra"
+    ],
+    "courses_streams": [
+      "Engineering",
+      "Computer Science",
+      "Pharmacy"
+    ],
+    "target_categories": [
+      "OBC",
+      "SC",
+      "ST",
+      "EWS"
+    ],
+    "amount_benefits": "Up to Rs. 50,000 per year tuition reimbursement (synthetic sample)",
+    "start_date": "2026-07-15",
+    "closing_date": "2026-12-15",
+    "eligibility_summary": "Maharashtra domiciled Diploma/Undergraduate students in Engineering, CS, or Pharmacy belonging to OBC/SC/ST/EWS categories with family income up to Rs. 4,00,000 and previous exam marks >= 50%.",
+    "official_source_url": "https://example.org/synthetic/mh-tech-grant",
+    "application_url": null,
+    "last_verified_date": null,
+    "is_active": true,
+    "is_synthetic": true,
+    "criteria": [
+      {
+        "field_name": "domicile_state",
+        "criterion_label": "State of Domicile",
+        "operator": "eq",
+        "expected_value": "Maharashtra",
+        "value_type": "string",
+        "is_mandatory": true,
+        "explanation_template": "Requires Maharashtra domicile.",
+        "display_order": 1
+      },
+      {
+        "field_name": "education_level",
+        "criterion_label": "Education Level",
+        "operator": "in",
+        "expected_value": [
+          "Diploma",
+          "Undergraduate"
+        ],
+        "value_type": "list",
+        "is_mandatory": true,
+        "explanation_template": "Must be enrolled in Diploma or Undergraduate study.",
+        "display_order": 2
+      },
+      {
+        "field_name": "category",
+        "criterion_label": "Eligible Category",
+        "operator": "in",
+        "expected_value": [
+          "OBC",
+          "SC",
+          "ST",
+          "EWS"
+        ],
+        "value_type": "list",
+        "is_mandatory": true,
+        "explanation_template": "Applicable to OBC, SC, ST, or EWS students.",
+        "display_order": 3
+      },
+      {
+        "field_name": "previous_exam_percentage",
+        "criterion_label": "Previous Exam Minimum Percentage",
+        "operator": "gte",
+        "expected_value": 50,
+        "value_type": "number",
+        "unit": "%",
+        "is_mandatory": true,
+        "explanation_template": "Requires at least 50% in the previous qualifying exam.",
+        "display_order": 4
+      },
+      {
+        "field_name": "annual_family_income",
+        "criterion_label": "Maximum Annual Family Income",
+        "operator": "lte",
+        "expected_value": 400000,
+        "value_type": "number",
+        "unit": "INR",
+        "is_mandatory": true,
+        "explanation_template": "Annual family income must be Rs. 4,00,000 or less.",
+        "display_order": 5
+      }
+    ],
+    "required_documents": [
+      {
+        "doc_type": "domicile_certificate",
+        "doc_label": "Maharashtra Domicile Certificate",
+        "description": "Proof of state residence/domicile.",
+        "is_mandatory": true,
+        "display_order": 1
+      },
+      {
+        "doc_type": "caste_certificate",
+        "doc_label": "Caste / Category Certificate",
+        "description": "Valid category certificate if claiming reserved category.",
+        "is_mandatory": true,
+        "display_order": 2
+      },
+      {
+        "doc_type": "income_certificate",
+        "doc_label": "Income Certificate",
+        "description": "Latest annual family income certificate.",
+        "is_mandatory": true,
+        "display_order": 3
+      },
+      {
+        "doc_type": "marksheet",
+        "doc_label": "Previous Qualifying Exam Marksheet",
+        "description": "Marksheet verifying previous exam percentage.",
+        "is_mandatory": true,
+        "display_order": 4
+      }
+    ]
+  },
+  {
+    "scholarship_id": "SYN-STAT-002",
+    "name": "[SAMPLE] Karnataka Women in Higher Education Support",
+    "provider_name": "Synthetic State Higher Education Council Example (Karnataka)",
+    "provider_type": "STATE_GOVERNMENT",
+    "description": "SYNTHETIC SAMPLE RECORD FOR DEVELOPMENT AND TESTING ONLY. Illustrates state-level gender and income criteria.",
+    "education_levels": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "eligible_states": [
+      "Karnataka"
+    ],
+    "courses_streams": [
+      "ALL"
+    ],
+    "target_categories": [
+      "ALL"
+    ],
+    "amount_benefits": "Rs. 25,000 per year academic stipend (synthetic sample)",
+    "start_date": "2026-08-10",
+    "closing_date": "2026-11-10",
+    "eligibility_summary": "Female students domiciled in Karnataka enrolled in Undergraduate or Postgraduate courses with at least 65% marks and annual family income below Rs. 3,50,000.",
+    "official_source_url": "https://example.org/synthetic/ka-women-higher-ed",
+    "application_url": null,
+    "last_verified_date": null,
+    "is_active": true,
+    "is_synthetic": true,
+    "criteria": [
+      {
+        "field_name": "domicile_state",
+        "criterion_label": "State of Domicile",
+        "operator": "eq",
+        "expected_value": "Karnataka",
+        "value_type": "string",
+        "is_mandatory": true,
+        "explanation_template": "Must hold Karnataka domicile.",
+        "display_order": 1
+      },
+      {
+        "field_name": "gender",
+        "criterion_label": "Gender",
+        "operator": "eq",
+        "expected_value": "Female",
+        "value_type": "string",
+        "is_mandatory": true,
+        "explanation_template": "Scheme is specifically for female applicants.",
+        "display_order": 2
+      },
+      {
+        "field_name": "marks_percentage",
+        "criterion_label": "Minimum Marks Percentage",
+        "operator": "gte",
+        "expected_value": 65,
+        "value_type": "number",
+        "unit": "%",
+        "is_mandatory": true,
+        "explanation_template": "Requires at least 65% marks.",
+        "display_order": 3
+      },
+      {
+        "field_name": "annual_family_income",
+        "criterion_label": "Annual Family Income Limit (Strict)",
+        "operator": "lt",
+        "expected_value": 350000,
+        "value_type": "number",
+        "unit": "INR",
+        "is_mandatory": true,
+        "explanation_template": "Annual family income must be strictly below Rs. 3,50,000.",
+        "display_order": 4
+      }
+    ],
+    "required_documents": [
+      {
+        "doc_type": "domicile_certificate",
+        "doc_label": "Karnataka Domicile Certificate",
+        "description": "Proof of Karnataka residence.",
+        "is_mandatory": true,
+        "display_order": 1
+      },
+      {
+        "doc_type": "marksheet",
+        "doc_label": "Academic Marksheet",
+        "description": "Latest qualifying marksheet.",
+        "is_mandatory": true,
+        "display_order": 2
+      },
+      {
+        "doc_type": "income_certificate",
+        "doc_label": "Income Certificate",
+        "description": "Annual household income proof.",
+        "is_mandatory": true,
+        "display_order": 3
+      },
+      {
+        "doc_type": "id_proof",
+        "doc_label": "Identity Proof",
+        "description": "Government-issued identity document (optional pre-check).",
+        "is_mandatory": false,
+        "display_order": 4
+      }
+    ]
+  },
+  {
+    "scholarship_id": "SYN-PRIV-001",
+    "name": "[SAMPLE] Apex Foundation STEM Merit Award",
+    "provider_name": "Synthetic Private Foundation Example",
+    "provider_type": "PRIVATE",
+    "description": "SYNTHETIC SAMPLE RECORD FOR DEVELOPMENT AND TESTING ONLY. Demonstrates a private foundation scholarship with institution-type and course filtering.",
+    "education_levels": [
+      "Undergraduate"
+    ],
+    "eligible_states": [
+      "ALL"
+    ],
+    "courses_streams": [
+      "Engineering",
+      "Science",
+      "Computer Science"
+    ],
+    "target_categories": [
+      "ALL"
+    ],
+    "amount_benefits": "Rs. 75,000 one-time grant + mentorship (synthetic sample)",
+    "start_date": "2026-06-01",
+    "closing_date": "2026-12-31",
+    "eligibility_summary": "Undergraduate STEM students in Government or Government-Aided institutions with at least 75% marks and annual family income up to Rs. 6,00,000.",
+    "official_source_url": "https://example.org/synthetic/apex-stem-award",
+    "application_url": null,
+    "last_verified_date": null,
+    "is_active": true,
+    "is_synthetic": true,
+    "criteria": [
+      {
+        "field_name": "course_stream",
+        "criterion_label": "Eligible Course / Stream",
+        "operator": "in",
+        "expected_value": [
+          "Engineering",
+          "Science",
+          "Computer Science"
+        ],
+        "value_type": "list",
+        "is_mandatory": true,
+        "explanation_template": "Must study Engineering, Science, or Computer Science.",
+        "display_order": 1
+      },
+      {
+        "field_name": "institution_type",
+        "criterion_label": "Institution Type",
+        "operator": "in",
+        "expected_value": [
+          "Government",
+          "Government-Aided"
+        ],
+        "value_type": "list",
+        "is_mandatory": true,
+        "explanation_template": "Available to students in Government or Government-Aided institutions.",
+        "display_order": 2
+      },
+      {
+        "field_name": "marks_percentage",
+        "criterion_label": "Minimum Marks Percentage",
+        "operator": "gte",
+        "expected_value": 75,
+        "value_type": "number",
+        "unit": "%",
+        "is_mandatory": true,
+        "explanation_template": "Requires at least 75% marks.",
+        "display_order": 3
+      },
+      {
+        "field_name": "annual_family_income",
+        "criterion_label": "Maximum Annual Family Income",
+        "operator": "lte",
+        "expected_value": 600000,
+        "value_type": "number",
+        "unit": "INR",
+        "is_mandatory": true,
+        "explanation_template": "Annual family income must not exceed Rs. 6,00,000.",
+        "display_order": 4
+      }
+    ],
+    "required_documents": [
+      {
+        "doc_type": "admission_letter",
+        "doc_label": "Institution Admission Letter",
+        "description": "Confirms STEM course enrollment.",
+        "is_mandatory": true,
+        "display_order": 1
+      },
+      {
+        "doc_type": "marksheet",
+        "doc_label": "Academic Marksheet",
+        "description": "Marksheet showing marks >= 75%.",
+        "is_mandatory": true,
+        "display_order": 2
+      },
+      {
+        "doc_type": "income_certificate",
+        "doc_label": "Income Certificate",
+        "description": "Annual family income verification.",
+        "is_mandatory": true,
+        "display_order": 3
+      }
+    ]
+  },
+  {
+    "scholarship_id": "SYN-PRIV-002",
+    "name": "[SAMPLE] Horizon Trust Postgraduate CGPA Fellowship",
+    "provider_name": "Synthetic Horizon Trust Example",
+    "provider_type": "PRIVATE",
+    "description": "SYNTHETIC SAMPLE RECORD FOR DEVELOPMENT AND TESTING ONLY. Uses a CGPA scale (not percentage) and intentionally omits application dates to verify 'Not specified' handling.",
+    "education_levels": [
+      "Postgraduate"
+    ],
+    "eligible_states": [
+      "ALL"
+    ],
+    "courses_streams": [
+      "ALL"
+    ],
+    "target_categories": [
+      "ALL"
+    ],
+    "amount_benefits": null,
+    "start_date": null,
+    "closing_date": null,
+    "eligibility_summary": "Postgraduate students in Year 1 or Year 2 with CGPA >= 7.5 on a 10-point scale. No automatic percentage-to-CGPA conversion is applied.",
+    "official_source_url": null,
+    "application_url": null,
+    "last_verified_date": null,
+    "is_active": true,
+    "is_synthetic": true,
+    "criteria": [
+      {
+        "field_name": "education_level",
+        "criterion_label": "Education Level",
+        "operator": "eq",
+        "expected_value": "Postgraduate",
+        "value_type": "string",
+        "is_mandatory": true,
+        "explanation_template": "Must be enrolled in a Postgraduate programme.",
+        "display_order": 1
+      },
+      {
+        "field_name": "cgpa",
+        "criterion_label": "Minimum CGPA (10-point scale)",
+        "operator": "gte",
+        "expected_value": 7.5,
+        "value_type": "number",
+        "unit": "CGPA",
+        "is_mandatory": true,
+        "explanation_template": "Requires CGPA of 7.5 or above on a 10-point scale.",
+        "display_order": 2
+      },
+      {
+        "field_name": "academic_year",
+        "criterion_label": "Maximum Academic Year",
+        "operator": "lte",
+        "expected_value": 2,
+        "value_type": "integer",
+        "unit": "year",
+        "is_mandatory": true,
+        "explanation_template": "Open to 1st or 2nd year Postgraduate students.",
+        "display_order": 3
+      }
+    ],
+    "required_documents": [
+      {
+        "doc_type": "marksheet",
+        "doc_label": "CGPA Grade Sheet / Marksheet",
+        "description": "Transcript displaying CGPA on a 10-point scale.",
+        "is_mandatory": true,
+        "display_order": 1
+      },
+      {
+        "doc_type": "bonafide_certificate",
+        "doc_label": "Bonafide Certificate",
+        "description": "Proof of current academic year.",
+        "is_mandatory": true,
+        "display_order": 2
+      }
+    ]
+  },
+  {
+    "scholarship_id": "SYN-PRIV-003",
+    "name": "[SAMPLE] Legacy Scholars Archive Grant (Inactive)",
+    "provider_name": "Synthetic Legacy Trust Example",
+    "provider_type": "PRIVATE",
+    "description": "SYNTHETIC SAMPLE RECORD FOR DEVELOPMENT AND TESTING ONLY. Inactive record with no structured criteria to test inactive filter and NEEDS_REVIEW safeguard.",
+    "education_levels": [
+      "Undergraduate",
+      "Diploma"
+    ],
+    "eligible_states": [
+      "ALL"
+    ],
+    "courses_streams": [
+      "ALL"
+    ],
+    "target_categories": [
+      "ALL"
+    ],
+    "amount_benefits": "Not specified",
+    "start_date": "2024-01-01",
+    "closing_date": "2024-03-31",
+    "eligibility_summary": "Historical synthetic record with no structured eligibility criteria; always requires manual review.",
+    "official_source_url": null,
+    "application_url": null,
+    "last_verified_date": null,
+    "is_active": false,
+    "is_synthetic": true,
+    "criteria": [],
+    "required_documents": []
+  },
+  {
+    "scholarship_id": "SYN-INST-001",
+    "name": "[SAMPLE] Deccan Institute Research Tuition Waiver",
+    "provider_name": "Synthetic Deccan Institute (Direct Sponsor Example)",
+    "provider_type": "EDUCATIONAL_INSTITUTION",
+    "description": "SYNTHETIC SAMPLE RECORD FOR DEVELOPMENT AND TESTING ONLY. Included to illustrate an educational institution only when the institution itself is the actual scholarship sponsor.",
+    "education_levels": [
+      "Postgraduate",
+      "PhD / Doctoral"
+    ],
+    "eligible_states": [
+      "ALL"
+    ],
+    "courses_streams": [
+      "Science",
+      "Engineering",
+      "Computer Science"
+    ],
+    "target_categories": [
+      "ALL"
+    ],
+    "amount_benefits": "50% tuition waiver for sponsored research scholars (synthetic sample)",
+    "start_date": "2026-07-01",
+    "closing_date": "2026-09-30",
+    "eligibility_summary": "Directly sponsored by the institution for PG/PhD scholars in Science, Engineering, or Computer Science with CGPA >= 8.0.",
+    "official_source_url": "https://example.org/synthetic/deccan-inst-waiver",
+    "application_url": null,
+    "last_verified_date": null,
+    "is_active": true,
+    "is_synthetic": true,
+    "criteria": [
+      {
+        "field_name": "education_level",
+        "criterion_label": "Education Level",
+        "operator": "in",
+        "expected_value": [
+          "Postgraduate",
+          "PhD / Doctoral"
+        ],
+        "value_type": "list",
+        "is_mandatory": true,
+        "explanation_template": "Must be enrolled in a PG or PhD programme.",
+        "display_order": 1
+      },
+      {
+        "field_name": "cgpa",
+        "criterion_label": "Minimum CGPA",
+        "operator": "gte",
+        "expected_value": 8.0,
+        "value_type": "number",
+        "unit": "CGPA",
+        "is_mandatory": true,
+        "explanation_template": "Requires minimum 8.0 CGPA.",
+        "display_order": 2
+      }
+    ],
+    "required_documents": [
+      {
+        "doc_type": "admission_letter",
+        "doc_label": "Research Admission / Offer Letter",
+        "description": "Institution admission proof.",
+        "is_mandatory": true,
+        "display_order": 1
+      },
+      {
+        "doc_type": "marksheet",
+        "doc_label": "Academic Transcript / Marksheet",
+        "description": "Official grade sheet displaying CGPA.",
+        "is_mandatory": true,
+        "display_order": 2
+      }
+    ]
+  },
+  {
+    "scholarship_id": "SYN-ADD-001",
+    "name": "[SAMPLE / SYNTHETIC] Rural Community Undergraduate Access Grant",
+    "provider_name": "SYNTHETIC SAMPLE PROVIDER 1",
+    "provider_type": "CENTRAL_GOVERNMENT",
+    "description": "SYNTHETIC SAMPLE RECORD FOR DEVELOPMENT AND TESTING ONLY. Synthetic annual tuition support for rural community undergraduate students.",
+    "education_levels": [
+      "Undergraduate"
+    ],
+    "eligible_states": [
+      "ALL"
+    ],
+    "courses_streams": [
+      "Arts",
+      "Commerce",
+      "Science"
+    ],
+    "target_categories": [
+      "ALL"
+    ],
+    "amount_benefits": "Synthetic sample benefit; no real award is represented.",
+    "start_date": null,
+    "closing_date": null,
+    "eligibility_summary": "First-generation undergraduate students with annual family income up to INR 220000.",
+    "official_source_url": "https://example.org/synthetic/syn-add-001",
+    "application_url": null,
+    "last_verified_date": null,
+    "is_active": true,
+    "is_synthetic": true,
+    "criteria": [
+      {
+        "field_name": "education_level",
+        "criterion_label": "Current Education Level",
+        "operator": "in",
+        "expected_value": [
+          "Undergraduate"
+        ],
+        "value_type": "list",
+        "is_mandatory": true,
+        "explanation_template": "Applicant must be enrolled at an eligible education level.",
+        "display_order": 1
+      },
+      {
+        "field_name": "annual_family_income",
+        "criterion_label": "Maximum Annual Family Income",
+        "operator": "lte",
+        "expected_value": 220000,
+        "value_type": "number",
+        "unit": "INR",
+        "is_mandatory": true,
+        "explanation_template": "First-generation undergraduate students with annual family income up to INR 220000.",
+        "display_order": 2
+      }
+    ],
+    "required_documents": [
+      {
+        "doc_type": "income_certificate",
+        "doc_label": "Income certificate",
+        "description": "Synthetic example requirement for development and testing.",
+        "is_mandatory": true,
+        "display_order": 1
+      }
+    ]
+  },
+  {
+    "scholarship_id": "SYN-ADD-002",
+    "name": "[SAMPLE / SYNTHETIC] Maharashtra Diploma Continuation Award",
+    "provider_name": "SYNTHETIC SAMPLE PROVIDER 2",
+    "provider_type": "STATE_GOVERNMENT",
+    "description": "SYNTHETIC SAMPLE RECORD FOR DEVELOPMENT AND TESTING ONLY. Synthetic study support for diploma students domiciled in Maharashtra.",
+    "education_levels": [
+      "Diploma"
+    ],
+    "eligible_states": [
+      "Maharashtra"
+    ],
+    "courses_streams": [
+      "Engineering",
+      "Computer Science"
+    ],
+    "target_categories": [
+      "ALL"
+    ],
+    "amount_benefits": "Synthetic sample benefit; no real award is represented.",
+    "start_date": null,
+    "closing_date": null,
+    "eligibility_summary": "Maharashtra diploma students with at least 50% previous exam marks.",
+    "official_source_url": "https://example.org/synthetic/syn-add-002",
+    "application_url": null,
+    "last_verified_date": null,
+    "is_active": true,
+    "is_synthetic": true,
+    "criteria": [
+      {
+        "field_name": "education_level",
+        "criterion_label": "Current Education Level",
+        "operator": "in",
+        "expected_value": [
+          "Diploma"
+        ],
+        "value_type": "list",
+        "is_mandatory": true,
+        "explanation_template": "Applicant must be enrolled at an eligible education level.",
+        "display_order": 1
+      },
+      {
+        "field_name": "previous_exam_percentage",
+        "criterion_label": "Minimum Previous Exam Percentage",
+        "operator": "gte",
+        "expected_value": 50,
+        "value_type": "number",
+        "unit": "%",
+        "is_mandatory": true,
+        "explanation_template": "Maharashtra diploma students with at least 50% previous exam marks.",
+        "display_order": 2
+      }
+    ],
+    "required_documents": [
+      {
+        "doc_type": "marksheet",
+        "doc_label": "Latest marksheet",
+        "description": "Synthetic example requirement for development and testing.",
+        "is_mandatory": true,
+        "display_order": 1
+      }
+    ]
+  },
+  {
+    "scholarship_id": "SYN-ADD-003",
+    "name": "[SAMPLE / SYNTHETIC] Women in Science Undergraduate Bursary",
+    "provider_name": "SYNTHETIC SAMPLE PROVIDER 3",
+    "provider_type": "PRIVATE",
+    "description": "SYNTHETIC SAMPLE RECORD FOR DEVELOPMENT AND TESTING ONLY. Synthetic bursary for women pursuing undergraduate science or engineering.",
+    "education_levels": [
+      "Undergraduate"
+    ],
+    "eligible_states": [
+      "ALL"
+    ],
+    "courses_streams": [
+      "Science",
+      "Engineering"
+    ],
+    "target_categories": [
+      "ALL"
+    ],
+    "amount_benefits": "Synthetic sample benefit; no real award is represented.",
+    "start_date": null,
+    "closing_date": null,
+    "eligibility_summary": "Women undergraduate students in science or engineering with at least 60% marks.",
+    "official_source_url": "https://example.org/synthetic/syn-add-003",
+    "application_url": null,
+    "last_verified_date": null,
+    "is_active": true,
+    "is_synthetic": true,
+    "criteria": [
+      {
+        "field_name": "education_level",
+        "criterion_label": "Current Education Level",
+        "operator": "in",
+        "expected_value": [
+          "Undergraduate"
+        ],
+        "value_type": "list",
+        "is_mandatory": true,
+        "explanation_template": "Applicant must be enrolled at an eligible education level.",
+        "display_order": 1
+      },
+      {
+        "field_name": "marks_percentage",
+        "criterion_label": "Minimum Marks Percentage",
+        "operator": "gte",
+        "expected_value": 60,
+        "value_type": "number",
+        "unit": "%",
+        "is_mandatory": true,
+        "explanation_template": "Women undergraduate students in science or engineering with at least 60% marks.",
+        "display_order": 2
+      }
+    ],
+    "required_documents": [
+      {
+        "doc_type": "marksheet",
+        "doc_label": "Latest marksheet",
+        "description": "Synthetic example requirement for development and testing.",
+        "is_mandatory": true,
+        "display_order": 1
+      }
+    ]
+  },
+  {
+    "scholarship_id": "SYN-ADD-004",
+    "name": "[SAMPLE / SYNTHETIC] Postgraduate Research Access Fellowship",
+    "provider_name": "SYNTHETIC SAMPLE PROVIDER 4",
+    "provider_type": "PRIVATE",
+    "description": "SYNTHETIC SAMPLE RECORD FOR DEVELOPMENT AND TESTING ONLY. Synthetic fellowship supporting postgraduate research students.",
+    "education_levels": [
+      "Postgraduate"
+    ],
+    "eligible_states": [
+      "ALL"
+    ],
+    "courses_streams": [
+      "ALL"
+    ],
+    "target_categories": [
+      "ALL"
+    ],
+    "amount_benefits": "Synthetic sample benefit; no real award is represented.",
+    "start_date": null,
+    "closing_date": null,
+    "eligibility_summary": "Postgraduate students with CGPA at least 7.0 on the institution scale.",
+    "official_source_url": "https://example.org/synthetic/syn-add-004",
+    "application_url": null,
+    "last_verified_date": null,
+    "is_active": true,
+    "is_synthetic": true,
+    "criteria": [
+      {
+        "field_name": "education_level",
+        "criterion_label": "Current Education Level",
+        "operator": "in",
+        "expected_value": [
+          "Postgraduate"
+        ],
+        "value_type": "list",
+        "is_mandatory": true,
+        "explanation_template": "Applicant must be enrolled at an eligible education level.",
+        "display_order": 1
+      },
+      {
+        "field_name": "cgpa",
+        "criterion_label": "Minimum Cgpa",
+        "operator": "gte",
+        "expected_value": 7.0,
+        "value_type": "number",
+        "unit": "CGPA",
+        "is_mandatory": true,
+        "explanation_template": "Postgraduate students with CGPA at least 7.0 on the institution scale.",
+        "display_order": 2
+      }
+    ],
+    "required_documents": [
+      {
+        "doc_type": "marksheet",
+        "doc_label": "Academic transcript",
+        "description": "Synthetic example requirement for development and testing.",
+        "is_mandatory": true,
+        "display_order": 1
+      }
+    ]
+  },
+  {
+    "scholarship_id": "SYN-ADD-005",
+    "name": "[SAMPLE / SYNTHETIC] Coastal State Learning Support Grant",
+    "provider_name": "SYNTHETIC SAMPLE PROVIDER 5",
+    "provider_type": "STATE_GOVERNMENT",
+    "description": "SYNTHETIC SAMPLE RECORD FOR DEVELOPMENT AND TESTING ONLY. Synthetic learning support for undergraduate students domiciled in Kerala.",
+    "education_levels": [
+      "Undergraduate"
+    ],
+    "eligible_states": [
+      "Kerala"
+    ],
+    "courses_streams": [
+      "ALL"
+    ],
+    "target_categories": [
+      "ALL"
+    ],
+    "amount_benefits": "Synthetic sample benefit; no real award is represented.",
+    "start_date": null,
+    "closing_date": null,
+    "eligibility_summary": "Kerala undergraduate students with annual family income up to INR 300000.",
+    "official_source_url": "https://example.org/synthetic/syn-add-005",
+    "application_url": null,
+    "last_verified_date": null,
+    "is_active": true,
+    "is_synthetic": true,
+    "criteria": [
+      {
+        "field_name": "education_level",
+        "criterion_label": "Current Education Level",
+        "operator": "in",
+        "expected_value": [
+          "Undergraduate"
+        ],
+        "value_type": "list",
+        "is_mandatory": true,
+        "explanation_template": "Applicant must be enrolled at an eligible education level.",
+        "display_order": 1
+      },
+      {
+        "field_name": "annual_family_income",
+        "criterion_label": "Maximum Annual Family Income",
+        "operator": "lte",
+        "expected_value": 300000,
+        "value_type": "number",
+        "unit": "INR",
+        "is_mandatory": true,
+        "explanation_template": "Kerala undergraduate students with annual family income up to INR 300000.",
+        "display_order": 2
+      }
+    ],
+    "required_documents": [
+      {
+        "doc_type": "income_certificate",
+        "doc_label": "Income certificate",
+        "description": "Synthetic example requirement for development and testing.",
+        "is_mandatory": true,
+        "display_order": 1
+      }
+    ]
+  }
+]
